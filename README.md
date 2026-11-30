@@ -2,7 +2,8 @@
 
 The Databases course project (Year 1, University of Bucharest, 2025–2026): the design, implementation and querying of a relational database for a dental clinic in **Oracle SQL**.
 
-The database covers patients, staff (doctors, assistants, receptionists), departments and treatment rooms, appointments and treatments, invoices, and the supply chain for medical products.
+The database covers patients, staff (doctors, assistants, receptionists), departments and treatment rooms, appointments and treatments, invoices and the supply chain for medical products.
+
 
 ## Schema
 - **20 tables**: 11 of them get their IDs from sequences.
@@ -37,6 +38,3 @@ sql/02_queries.sql             queries, DML, view, optimization
 diagrams/                      ER and conceptual diagrams
 docs/documentatie.pdf          full documentation (Romanian)
 ```
-
-## Running it
-Run `sql/01_create_and_insert.sql` and then `sql/02_queries.sql` in Oracle Database, for example with SQL Developer.
